@@ -98,7 +98,7 @@ const MatrixLoader = memo(({ onComplete }: { onComplete?: () => void }) => {
                 >
                     <div className="absolute -inset-10 bg-emerald-500/20 blur-3xl rounded-full animate-pulse" />
                     <h1 className="text-5xl md:text-7xl font-black tracking-[0.2em] text-white italic drop-shadow-[0_0_15px_rgba(255,255,255,0.5)]">
-                        GENESIS
+                        No Cap
                     </h1>
                     <div className="mt-2 h-1 w-full bg-gradient-to-r from-transparent via-emerald-500 to-transparent" />
                 </motion.div>
