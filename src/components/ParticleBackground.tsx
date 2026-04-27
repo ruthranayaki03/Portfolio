@@ -23,10 +23,10 @@ const ParticleBackground = memo(() => {
     };
     resize();
     
-    // Particle counts
-    const particleCount = Math.min(60, Math.floor(window.innerWidth / 25));
-    const starCount = Math.min(100, Math.floor(window.innerWidth / 15));
-    const glitterCount = Math.min(30, Math.floor(window.innerWidth / 50));
+    // Particle counts - Maxed out for an ultra-immersive look
+    const particleCount = Math.min(150, Math.floor(window.innerWidth / 10));
+    const starCount = Math.min(600, Math.floor(window.innerWidth / 3));
+    const glitterCount = Math.min(350, Math.floor(window.innerWidth / 4));
     
     const particles: Particle[] = [];
     const stars: Star[] = [];
@@ -60,8 +60,8 @@ const ParticleBackground = memo(() => {
       glitters.push({
         x: Math.random() * window.innerWidth,
         y: Math.random() * window.innerHeight,
-        size: Math.random() * 2 + 1,
-        opacity: Math.random() * 0.8 + 0.2,
+        size: Math.random() * 2.5 + 1.2, // Slightly larger glitters
+        opacity: Math.random() * 0.9 + 0.3,
         twinkleSpeed: Math.random() * 0.05 + 0.02,
         phase: Math.random() * Math.PI * 2
       });
